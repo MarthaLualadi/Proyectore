@@ -1508,9 +1508,13 @@ function App() {
                         >
                           {MATERIAL_TYPES
                             .filter(type => !['orgánico', 'organico'].includes(type.toLowerCase()))
-                            .map(type => (
-                              <option key={type} value={type}>{type}</option>
-                            ))}
+                            .map(type => {
+                              const lower = type.toLowerCase();
+                              const normalized = (lower.includes('caja') || lower.includes('carton')) ? 'Cartón' : type;
+                              return (
+                                <option key={type} value={normalized}>{normalized}</option>
+                              );
+                            })}
                         </select>
                       </div>
 
