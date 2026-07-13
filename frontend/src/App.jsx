@@ -1506,9 +1506,11 @@ function App() {
                           value={materialForm.materialType}
                           onChange={(e) => setMaterialForm({ ...materialForm, materialType: e.target.value })}
                         >
-                          {MATERIAL_TYPES.map(type => (
-                            <option key={type} value={type}>{type}</option>
-                          ))}
+                          {MATERIAL_TYPES
+                            .filter(type => !['orgánico', 'organico'].includes(type.toLowerCase()))
+                            .map(type => (
+                              <option key={type} value={type}>{type}</option>
+                            ))}
                         </select>
                       </div>
 
