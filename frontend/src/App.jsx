@@ -1735,7 +1735,7 @@ function App() {
                         Deben entregarse <strong>limpios y secos</strong> en <strong>bolsa blanca</strong> preferiblemente:
                       </p>
                       <ul style={{ paddingLeft: '20px', fontSize: '0.9rem', lineHeight: '1.6' }}>
-                        <li><strong>Papel y Cartón:</strong> Libretas, periódicos, cajas.</li>
+                        <li><strong>Papel y Cartón:</strong> Libretas, periódicos, cartón.</li>
                         <li><strong>Plástico:</strong> Botellas de bebidas, envases.</li>
                         <li><strong>Vidrio:</strong> Botellas de botellones, tarros.</li>
                         <li><strong>Textiles:</strong> Ropa limpia en desuso.</li>
